@@ -1,0 +1,5 @@
+./build/apps/a.exe
+f-o== 0
+[LOG] Found tag l
+[LOG] Ignoring tag l
+make: *** [Makefile:84: test] Segmentation fault (core dumped)

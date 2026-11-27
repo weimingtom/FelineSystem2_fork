@@ -1,0 +1,1634 @@
+./build/apps/a.exe
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 100
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 156
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 7297
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 7353
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 7378
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 7434
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1309
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1365
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1302
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1358
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+[LOG] sys_sel_02 contains 5 frames; Size: 17818
+[LOG] RleData uncompress error
+[LOG] Could not get pixels from frame
+[LOG] Cached: sys_sel_02[2]
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 67
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 123
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 70
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 126
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1153
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1209
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1400
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1456
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1396
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1452
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1406
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1462
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1268
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1324
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1504
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1560
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1707
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1763
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1853
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1909
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1596
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1652
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1683
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1739
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1672
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1728
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1777
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1833
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1376
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1432
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1011
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1067
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2566
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2622
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2877
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2933
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2357
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2413
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2380
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2436
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2427
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2483
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2628
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2684
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1376
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1432
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1011
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1067
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2566
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2622
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2877
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2933
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2357
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2413
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2380
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2436
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2427
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2483
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2628
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2684
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 933
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 989
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 801
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 857
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1908
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1964
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2054
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2110
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1708
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1764
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1801
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1857
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1802
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1858
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1887
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1943
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 67
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 123
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 73
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 129
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 73
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 129
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 82
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 138
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 50818
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 50874
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1997
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2053
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 72
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 128
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+[LOG] sys_mwnd_43 contains 45 frames; Size: 123664
+[LOG] RleData uncompress error
+[LOG] Could not get pixels from frame
+[LOG] Cached: sys_mwnd_43[43]
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 67
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 123
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 70
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 126
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1153
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1209
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1400
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1456
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1396
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1452
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1406
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1462
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1268
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1324
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1504
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1560
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1707
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1763
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1853
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1909
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1596
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1652
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1683
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1739
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1672
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1728
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1777
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1833
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1376
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1432
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1011
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1067
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2566
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2622
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2877
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2933
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2357
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2413
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2380
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2436
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2427
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2483
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2628
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2684
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1376
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1432
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1011
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1067
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2566
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2622
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2877
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2933
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2357
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2413
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2380
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2436
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2427
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2483
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2628
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2684
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 933
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 989
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 801
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 857
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1908
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1964
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 2054
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2110
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1708
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1764
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1801
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1857
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1802
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1858
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1887
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 1943
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 67
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 123
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 73
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 129
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 73
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 129
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 82
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 138
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 50818
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 50874
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 1997
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 2053
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+f-o== 0
+[LOG] Found tag stdinfo
+offsetNext== 72
+f-o== 56
+[LOG] Found tag img0000
+offsetNext== 0
+f-o== 128
+[LOG] Found tag cptype
+[LOG] Ignoring tag cptype
+offset==0, break
+[LOG] sys_mwnd_42 contains 45 frames; Size: 123664
+[LOG] RleData uncompress error
+[LOG] Could not get pixels from frame
+[LOG] Cached: sys_mwnd_42[42]
+[LOG] Parsed 105454 KIF entries
+[LOG] Script uncompress error
+[LOG] Start section
+[LOG] Script not loaded!
+[LOG] End section
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
+[LOG] NULL texture in cache
