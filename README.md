@@ -6,7 +6,7 @@
 * Double click MINGW64.exe
 * (mingw64: signature from "Christoph Reiter (MSYS2 development key) <reiter.christoph@gmail.com>" is unknown trust)
 * (see https://github.com/sandboxie-plus/Sandboxie/issues/3466)
-* rm -r /etc/pacman.d/gnupg/ && pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* rm -rf /etc/pacman.d/gnupg/ && pacman-key --init && while ! pacman-key --populate msys2; do continue; done
 * $ pacman -Sy
 * $ pacman -S make
 * $ pacman -S mingw-w64-x86_64-make
