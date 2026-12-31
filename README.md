@@ -43,7 +43,7 @@ $ python extract_scene_int.py ./scene.int ./out/.
 
 ## Why does not image.int work ?
 * see USE_HG3_PATH in include/file.hpp
-* And extract any image.int (I use 灰色的果实（グリザイアの果実）.zip, this is 汉化版(from touchgal, not sure?)) by garbro (need to choose game name), then put *.hg3 files to ./build/apps/assets/image/., then run 'make -f Makefile.msys2 test'
+* And extract any image.int (I use 灰色的果实（グリザイアの果実）.zip, this is 汉化版 (??? from touchgal ??? not sure) ) by garbro (need to choose game name), then put *.hg3 files to ./build/apps/assets/image/., then run 'make -f Makefile.msys2 test'
 
 -------------
 
