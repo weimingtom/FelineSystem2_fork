@@ -31,6 +31,16 @@
 * make test
 * make debug
 
+## How to get Blowfish FileKey
+* https://github.com/weimingtom/FelineSystem2_fork/blob/master/tool_scene_int/README.md
+```
+$ rm -rf out
+$ python extract_scene_int.py ./scene.int ./out/.
+```
+* https://github.com/weimingtom/FelineSystem2_fork/blob/master/tool_scene_int/summary.md
+* https://github.com/weimingtom/FelineSystem2_fork/blob/master/tool_scene_int/summary2.md
+* https://github.com/weimingtom/FelineSystem2_fork/blob/master/tool_scene_int/SCENE_INT.md
+
 -------------
 
 # ![icon](https://i.imgur.com/fgr54yA.png) FelineSystem2
