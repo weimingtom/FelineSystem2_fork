@@ -1,5 +1,7 @@
 #pragma once
 
+#define USE_HG3_PATH 1
+
 #include <utils.hpp>
 #include <asmodean.h>
 #include <blowfish.h>
@@ -85,8 +87,15 @@ public:
                 TCallback cb;
                 UdInType userdata;
             } A;
-
+#if USE_HG3_PATH
+			if (kte.Filename == "image.int") {
+				fetchFileAndProcess(ASSETS + std::string("image/") + fname, this, &FileManager::decryptKifAndProcess0<A>, A{kte, classobj, cb, userdata}, 0, length);
+			} else {
+				fetchFileAndProcess(ASSETS + kte.Filename, this, &FileManager::decryptKifAndProcess<A>, A{kte, classobj, cb, userdata}, offset, length);
+			}
+#else
             fetchFileAndProcess(ASSETS + kte.Filename, this, &FileManager::decryptKifAndProcess<A>, A{kte, classobj, cb, userdata}, offset, length);
+#endif
         }
     }
 
@@ -97,7 +106,7 @@ public:
     {
         typedef FFAP_CB(TCallback);
 
-        // LOG << "Fetch: " << fpath;
+        LOG << "============================>Fetch: " << fpath;
 
 #ifdef __EMSCRIPTEN__
 
@@ -219,5 +228,13 @@ private:
         (a.classobj->*a.cb)(data, sz, a.userdata);
     }
 
+	template <typename A>
+    void decryptKifAndProcess0(byte *data, size_t sz, const A a)
+    {
+        // Call the original callback function
+        (a.classobj->*a.cb)(data, sz, a.userdata);
+    }
+	
+	
     std::vector<byte> readFile(const std::string &, uint64_t = 0, uint64_t = 0);
 };

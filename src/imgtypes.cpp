@@ -4,7 +4,8 @@
 #include <SDL2/SDL_ttf.h>
 
 // Constructor for non-updating images
-Image::Image(ImageManager &imageManager, std::string n, int x, int y, Uint8 alpha) : imageManager{imageManager}, renderer{imageManager.getRenderer()}, textureCache{imageManager.getCache()}, baseName{n}, xShift{x}, yShift{y}, targetAlpha{alpha} {}
+Image::Image(ImageManager &imageManager, std::string n, int x, int y, Uint8 alpha) : imageManager{imageManager}, renderer{imageManager.getRenderer()}, textureCache{imageManager.getCache()}, baseName{n}, xShift{x}, yShift{y}, targetAlpha{alpha} {
+}
 
 // Main constructor to init with renderer and cache (not required as default arguments are available for the above constructor)
 // Image::Image(ImageManager &imageManager) : imageManager{imageManager}, renderer{imageManager.getRenderer()}, textureCache{imageManager.getCache()} {}
@@ -70,6 +71,7 @@ void Image::fetch()
     // Initialize cache entry with NULL (more efficient but prevents failed fetches from retrying)
     // textureCache[name];
 
+	printf("==============>baseName + IMAGE_EXT %s\n", (baseName + IMAGE_EXT).c_str());
     imageManager.getFileManager().fetchAssetAndProcess(baseName + IMAGE_EXT, &imageManager, &ImageManager::processImage, ImageData{baseName, 0, this});
 }
 

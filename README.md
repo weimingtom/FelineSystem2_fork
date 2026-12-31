@@ -29,6 +29,9 @@
 * make test
 * make debug
 
+## Why image.int does not work ?
+* see USE_HG3_PATH in include/file.hpp
+
 -------------
 
 # ![icon](https://i.imgur.com/fgr54yA.png) FelineSystem2
