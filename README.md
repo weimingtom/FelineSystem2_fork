@@ -2,19 +2,21 @@
 [WIP] My fork of kokseen1/FelineSystem2
 
 ## How to build for Msys2
-* Launch msys2
-* Double click MINGW64.exe
+* Double click ucrt64.exe (MSYS2 UCRT64) to launch msys2
+* 
 * (mingw64: signature from "Christoph Reiter (MSYS2 development key) <reiter.christoph@gmail.com>" is unknown trust)
 * (see https://github.com/sandboxie-plus/Sandboxie/issues/3466)
 * rm -rf /etc/pacman.d/gnupg/ && pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* 
 * $ pacman -Sy
-* $ pacman -S make
-* $ pacman -S mingw-w64-x86_64-make
-* $ pacman -S mingw-w64-x86_64-gcc
-* $ pacman -S mingw-w64-x86_64-SDL2_mixer 
-* $ pacman -S mingw-w64-x86_64-SDL2_ttf
-* $ pacman -S mingw-w64-x86_64-gdb
-* $ make
+* 
+* $ pacman -S make 
+* (not need) $ pacman -S ucrt64/mingw-w64-ucrt-x86_64-make 
+* $ pacman -S ucrt64/mingw-w64-ucrt-x86_64-gcc 
+* $ pacman -S ucrt64/mingw-w64-ucrt-x86_64-SDL2_mixer 
+* $ pacman -S ucrt64/mingw-w64-ucrt-x86_64-SDL2_ttf 
+* $ pacman -S ucrt64/mingw-w64-ucrt-x86_64-gdb
+* 
 * make -f Makefile.msys2 clean
 * make -f Makefile.msys2 -j8
 * make -f Makefile.msys2 test
