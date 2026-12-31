@@ -12,6 +12,16 @@
 #$ pacman -S mingw-w64-x86_64-SDL2_ttf
 #$ pacman -S mingw-w64-x86_64-gdb
 
+#MSYS2 UCRT64
+#$ pacman -Sy
+#$ pacman -S make 
+#$ pacman -S ucrt64/mingw-w64-ucrt-x86_64-make 
+#$ pacman -S ucrt64/mingw-w64-ucrt-x86_64-gcc 
+#$ pacman -S ucrt64/mingw-w64-ucrt-x86_64-SDL2_mixer 
+#$ pacman -S ucrt64/mingw-w64-ucrt-x86_64-SDL2_ttf 
+#$ pacman -S ucrt64/mingw-w64-ucrt-x86_64-gdb
+
+
 EMXX     := em++
 CXX      := g++
 EMPPFLAGS := -DASSETS=\"assets/\"

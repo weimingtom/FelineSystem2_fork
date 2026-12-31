@@ -1,0 +1,314 @@
+$ python extract_scene_int.py -h
+usage: extract_scene_int.py [-h] [--cst] [--text] [--text-only] archive [out_dir]
+
+CatSystem2 .int (KIF) 解密解包
+
+positional arguments:
+  archive      scene.int 路径
+  out_dir      输出目录
+
+options:
+  -h, --help   show this help message and exit
+  --cst        额外写出 CatScene 解压后的脚本数据 (.script)
+  --text       额外写出 CST 中可读的字符串/命令 (.txt)
+  --text-only  只写出可读文本，不写 .cst 原始文件
+
+$ python extract_scene_int.py ./scene.int ./out/.
+Traceback (most recent call last):
+  File "D:/work/FelineSystem2_fork/tool_scene_int/extract_scene_int.py", line 309, in <module>
+    main()
+    ~~~~^^
+  File "D:/work/FelineSystem2_fork/tool_scene_int/extract_scene_int.py", line 299, in main
+    extract(
+    ~~~~~~~^
+        Path(args.archive),
+        ^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        text_only=args.text_only,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:/work/FelineSystem2_fork/tool_scene_int/extract_scene_int.py", line 234, in extract
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:/msys64/ucrt64/lib/python3.14/pathlib/__init__.py", line 1011, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] 当文件已存在时，无法创建该文件。: 'out'
+
+$ python extract_scene_int.py ./scene.int ./out/.
+[*] 归档: scene.int  (4233722 字节)
+[*] 条目: 264   Blowfish FileKey = a4b7f678
+[*] 输出目录: out
+
+   #  文件名                          偏移      长度  BeaufortKey  类型
+   0  amane_cm.cst              19160      81           28  CatScene 编译脚本 -> 74 字节
+   1  amane_ed.cst              19313      81           33  CatScene 编译脚本 -> 74 字节
+   2  amane_edSKIP.cst          19466     125            8  CatScene 编译脚本 -> 135 字节
+   3  ama_001.cst               19663   38456            8  CatScene 编译脚本 -> 177399 字节
+   4  ama_002.cst               58191   49071            2  CatScene 编译脚本 -> 250088 字节
+   5  ama_003.cst              107334   10579            5  CatScene 编译脚本 -> 40529 字节
+   6  ama_004.cst              117985   46211           24  CatScene 编译脚本 -> 218204 字节
+   7  ama_005.cst              164268   45941           21  CatScene 编译脚本 -> 177501 字节
+   8  ama_006.cst              210281   16078           17  CatScene 编译脚本 -> 70251 字节
+   9  ama_006a.cst             226431      52           33  CatScene 编译脚本 -> 43 字节
+  10  ama_006b.cst             226555      52           46  CatScene 编译脚本 -> 43 字节
+  11  ama_007.cst              226679     131           28  CatScene 编译脚本 -> 167 字节
+  12  ama_007_02.cst           226882     253            9  CatScene 编译脚本 -> 447 字节
+  13  ama_007_03.cst           227207   32020           49  CatScene 编译脚本 -> 104626 字节
+  14  ama_008.cst              259299     146            8  CatScene 编译脚本 -> 199 字节
+  15  ama_008_02.cst           259517     253           28  CatScene 编译脚本 -> 447 字节
+  16  ama_008_03.cst           259842   21631           34  CatScene 编译脚本 -> 76272 字节
+  17  ama_h.cst                281545   13024           14  CatScene 编译脚本 -> 43450 字节
+  18  ama_h_01.cst             294641    1460           51  CatScene 编译脚本 -> 4011 字节
+  19  ama_h_02.cst             296173   27531            3  CatScene 编译脚本 -> 120727 字节
+  20  ama_h_03.cst             323776   25015           17  CatScene 编译脚本 -> 112697 字节
+  21  ama_h_04.cst             348863   18288           41  CatScene 编译脚本 -> 74174 字节
+  22  ama_old_001.cst          367223   47379           50  CatScene 编译脚本 -> 180211 字节
+  23  ama_old_002.cst          414674   64594           17  CatScene 编译脚本 -> 267856 字节
+  24  ama_old_003.cst          479340   21761           25  CatScene 编译脚本 -> 82960 字节
+  25  ama_old_004.cst          501173   22380           32  CatScene 编译脚本 -> 80835 字节
+  26  ama_old_005.cst          523625    7643           32  CatScene 编译脚本 -> 21105 字节
+  27  ama_old_006.cst          531340    9924            8  CatScene 编译脚本 -> 34017 字节
+  28  ama_old_007.cst          541336   33510           22  CatScene 编译脚本 -> 118595 字节
+  29  ama_old_008.cst          574918   11003           15  CatScene 编译脚本 -> 35689 字节
+  30  ama_old_009.cst          585993   10887           37  CatScene 编译脚本 -> 36026 字节
+  31  ama_old_010.cst          596952    8431           20  CatScene 编译脚本 -> 28584 字节
+  32  ama_old_011.cst          605455    7684            6  CatScene 编译脚本 -> 22127 字节
+  33  ama_old_012.cst          613211   10013           45  CatScene 编译脚本 -> 28780 字节
+  34  ama_old_013.cst          623296    7965            3  CatScene 编译脚本 -> 25843 字节
+  35  ama_old_014.cst          631333    4130           19  CatScene 编译脚本 -> 8882 字节
+  36  ama_old_015.cst          635535   18474            3  CatScene 编译脚本 -> 61875 字节
+  37  ama_old_016.cst          654081    8149            4  CatScene 编译脚本 -> 22474 字节
+  38  com01.cst                662302   17094           50  CatScene 编译脚本 -> 68317 字节
+  39  com02.cst                679468   15157           36  CatScene 编译脚本 -> 57393 字节
+  40  com03.cst                694697    9808           35  CatScene 编译脚本 -> 35901 字节
+  41  com04.cst                704577   23057           11  CatScene 编译脚本 -> 83167 字节
+  42  com05.cst                727706   13917            9  CatScene 编译脚本 -> 56215 字节
+  43  com06.cst                741695   18900           13  CatScene 编译脚本 -> 99989 字节
+  44  com07.cst                760667   10949            7  CatScene 编译脚本 -> 35793 字节
+  45  com08.cst                771688   14608           13  CatScene 编译脚本 -> 59705 字节
+  46  com09.cst                786368   12095           36  CatScene 编译脚本 -> 42180 字节
+  47  com10.cst                798535    9279            1  CatScene 编译脚本 -> 29993 字节
+  48  com11.cst                807886   21774           13  CatScene 编译脚本 -> 97522 字节
+  49  com12.cst                829732   23663            3  CatScene 编译脚本 -> 101651 字节
+  50  com13.cst                853467   12658            6  CatScene 编译脚本 -> 57973 字节
+  51  com14.cst                866197   14433            1  CatScene 编译脚本 -> 66865 字节
+  52  com15.cst                880702   12072           23  CatScene 编译脚本 -> 41914 字节
+  53  com16.cst                892846    9966           38  CatScene 编译脚本 -> 45135 字节
+  54  com17.cst                902884   11998           43  CatScene 编译脚本 -> 45175 字节
+  55  com18.cst                914954   21917           18  CatScene 编译脚本 -> 73492 字节
+  56  com19.cst                936943   10978           31  CatScene 编译脚本 -> 49418 字节
+  57  com20.cst                947993   28395           23  CatScene 编译脚本 -> 128664 字节
+  58  com21.cst                976460   25026           21  CatScene 编译脚本 -> 78919 字节
+  59  com22.cst               1001558   19258           39  CatScene 编译脚本 -> 77883 字节
+  60  com23.cst               1020888   11827           44  CatScene 编译脚本 -> 57982 字节
+  61  com24.cst               1032787   16780            4  CatScene 编译脚本 -> 70604 字节
+  62  com25.cst               1049639   27290           18  CatScene 编译脚本 -> 135310 字节
+  63  com26.cst               1077001   30872           19  CatScene 编译脚本 -> 146036 字节
+  64  com27.cst               1107945   16890           28  CatScene 编译脚本 -> 83435 字节
+  65  com28.cst               1124907   23039           40  CatScene 编译脚本 -> 103164 字节
+  66  com29.cst               1148018    7810           28  CatScene 编译脚本 -> 34160 字节
+  67  com30.cst               1155900   22918            8  CatScene 编译脚本 -> 97839 字节
+  68  com31.cst               1178890   24997           15  CatScene 编译脚本 -> 117265 字节
+  69  com32.cst               1203959   22477           17  CatScene 编译脚本 -> 73980 字节
+  70  com33.cst               1226508   11286           35  CatScene 编译脚本 -> 49017 字节
+  71  com33a.cst              1237866    2787           33  CatScene 编译脚本 -> 10787 字节
+  72  com33b.cst              1240725    2139           12  CatScene 编译脚本 -> 6667 字节
+  73  com33c.cst              1242936    6568           31  CatScene 编译脚本 -> 26667 字节
+  74  com34.cst               1249576   10315            6  CatScene 编译脚本 -> 55941 字节
+  75  com35.cst               1259963   25924           41  CatScene 编译脚本 -> 113665 字节
+  76  com36.cst               1285959   29372           46  CatScene 编译脚本 -> 126935 字节
+  77  com37.cst               1315403   14211            4  CatScene 编译脚本 -> 60435 字节
+  78  com38.cst               1329686    9336           19  CatScene 编译脚本 -> 45012 字节
+  79  com38a.cst              1339094     606           42  CatScene 编译脚本 -> 1743 字节
+  80  com38b.cst              1339772     590           36  CatScene 编译脚本 -> 1675 字节
+  81  com38c.cst              1340434     586            6  CatScene 编译脚本 -> 1657 字节
+  82  com38d.cst              1341092    1027            3  CatScene 编译脚本 -> 3013 字节
+  83  com38e.cst              1342191     192           21  CatScene 编译脚本 -> 224 字节
+  84  com38f.cst              1342455     185           20  CatScene 编译脚本 -> 212 字节
+  85  com38g.cst              1342712     181            5  CatScene 编译脚本 -> 209 字节
+  86  com38h.cst              1342965    2086            5  CatScene 编译脚本 -> 8287 字节
+  87  com38i.cst              1345123     165           33  CatScene 编译脚本 -> 185 字节
+  88  com38j.cst              1345360     159           17  CatScene 编译脚本 -> 173 字节
+  89  com38k.cst              1345591     154            9  CatScene 编译脚本 -> 170 字节
+  90  com38l.cst              1345817     279            5  CatScene 编译脚本 -> 563 字节
+  91  com38m.cst              1346168     147           46  CatScene 编译脚本 -> 156 字节
+  92  com38n.cst              1346387     138           10  CatScene 编译脚本 -> 144 字节
+  93  com38o.cst              1346597     134            6  CatScene 编译脚本 -> 141 字节
+  94  com38p.cst              1346803    3792           37  CatScene 编译脚本 -> 16888 字节
+  95  com39.cst               1350667   17505           20  CatScene 编译脚本 -> 80187 字节
+  96  com40.cst               1368244    4029           28  CatScene 编译脚本 -> 10606 字节
+  97  com40a.cst              1372345    3077            3  CatScene 编译脚本 -> 9707 字节
+  98  com40b.cst              1375494   10676           44  CatScene 编译脚本 -> 44178 字节
+  99  com40c.cst              1386242     245            8  CatScene 编译脚本 -> 388 字节
+ 100  com41.cst               1386559   20098           20  CatScene 编译脚本 -> 105453 字节
+ 101  com42.cst               1406729   33825           12  CatScene 编译脚本 -> 186210 字节
+ 102  com43.cst               1440626   15867           46  CatScene 编译脚本 -> 72864 字节
+ 103  com44.cst               1456565   20863           17  CatScene 编译脚本 -> 111527 字节
+ 104  com45.cst               1477500   16701           33  CatScene 编译脚本 -> 81697 字节
+ 105  com46.cst               1494273   17364           36  CatScene 编译脚本 -> 99431 字节
+ 106  com46b.cst              1511709   20860           28  CatScene 编译脚本 -> 96222 字节
+ 107  com47a.cst              1532641   25120           49  CatScene 编译脚本 -> 107063 字节
+ 108  com47b.cst              1557833   27647           17  CatScene 编译脚本 -> 112418 字节
+ 109  com48.cst               1585552   34130            0  CatScene 编译脚本 -> 151099 字节
+ 110  com48a.cst              1619754    2356           29  CatScene 编译脚本 -> 7548 字节
+ 111  com48b.cst              1622182    5827           50  CatScene 编译脚本 -> 19936 字节
+ 112  com49.cst               1628081   48403           29  CatScene 编译脚本 -> 236081 字节
+ 113  com49a.cst              1676556    7998           20  CatScene 编译脚本 -> 29414 字节
+ 114  com49b.cst              1684626    3972           13  CatScene 编译脚本 -> 12453 字节
+ 115  com50.cst               1688670   16037           42  CatScene 编译脚本 -> 72093 字节
+ 116  com50a.cst              1704779    4663           12  CatScene 编译脚本 -> 16227 字节
+ 117  com50b.cst              1709514    7451           15  CatScene 编译脚本 -> 30822 字节
+ 118  com50c.cst              1717037     122           22  CatScene 编译脚本 -> 134 字节
+ 119  com51.cst               1717231   19098           17  CatScene 编译脚本 -> 76959 字节
+ 120  com51a.cst              1736401    4885           29  CatScene 编译脚本 -> 18546 字节
+ 121  com51b.cst              1741358    7562           12  CatScene 编译脚本 -> 34190 字节
+ 122  com51c.cst              1748992     227            0  CatScene 编译脚本 -> 346 字节
+ 123  com52.cst               1749291   22720            3  CatScene 编译脚本 -> 102855 字节
+ 124  grisaia_pv.cst          1772083      83           44  CatScene 编译脚本 -> 76 字节
+ 125  makina_cm.cst           1772238      82            9  CatScene 编译脚本 -> 75 字节
+ 126  makina_ed.cst           1772392      82            4  CatScene 编译脚本 -> 75 字节
+ 127  makina_edSKIP.cst       1772546    6110           28  CatScene 编译脚本 -> 16789 字节
+ 128  makina_edSKIP2.cst      1778728    4965           38  CatScene 编译脚本 -> 14767 字节
+ 129  mak_001.cst             1783765   42124            1  CatScene 编译脚本 -> 181372 字节
+ 130  mak_002.cst             1825961   34289           38  CatScene 编译脚本 -> 136685 字节
+ 131  mak_003.cst             1860322   34508            6  CatScene 编译脚本 -> 141173 字节
+ 132  mak_004.cst             1894902   49844           26  CatScene 编译脚本 -> 238528 字节
+ 133  mak_005.cst             1944818   47492           26  CatScene 编译脚本 -> 192543 字节
+ 134  mak_006.cst             1992382   42989           13  CatScene 编译脚本 -> 204253 字节
+ 135  mak_007.cst             2035443   48108           39  CatScene 编译脚本 -> 210833 字节
+ 136  mak_008a.cst            2083623   39651           27  CatScene 编译脚本 -> 147291 字节
+ 137  mak_008b.cst            2123346   50662           12  CatScene 编译脚本 -> 181409 字节
+ 138  mak_009.cst             2174080   42028           31  CatScene 编译脚本 -> 175206 字节
+ 139  mak_010.cst             2216180   45157           48  CatScene 编译脚本 -> 157425 字节
+ 140  mak_011.cst             2261409   33422           45  CatScene 编译脚本 -> 142140 字节
+ 141  mak_012.cst             2294903   30372           16  CatScene 编译脚本 -> 109112 字节
+ 142  mak_013.cst             2325347   24962           32  CatScene 编译脚本 -> 83085 字节
+ 143  mak_014.cst             2350381   56570            0  CatScene 编译脚本 -> 261704 字节
+ 144  mak_015.cst             2407023    8351           19  CatScene 编译脚本 -> 23930 字节
+ 145  mak_015h.cst            2415446   34626           47  CatScene 编译脚本 -> 147390 字节
+ 146  mak_016.cst             2450144   34310           10  CatScene 编译脚本 -> 132859 字节
+ 147  mak_017.cst             2484526   33863           30  CatScene 编译脚本 -> 119733 字节
+ 148  mak_018.cst             2518461     137            8  CatScene 编译脚本 -> 174 字节
+ 149  mak_018_1.cst           2518670     144           43  CatScene 编译脚本 -> 182 字节
+ 150  mak_018_2.cst           2518886   13412           42  CatScene 编译脚本 -> 57475 字节
+ 151  mak_019.cst             2532370     133           35  CatScene 编译脚本 -> 166 字节
+ 152  mak_019_1.cst           2532575     143           14  CatScene 编译脚本 -> 182 字节
+ 153  mak_019_2.cst           2532790   22713           12  CatScene 编译脚本 -> 80670 字节
+ 154  mak_17a.cst             2555575      52           28  CatScene 编译脚本 -> 43 字节
+ 155  mak_17b.cst             2555699      82           16  CatScene 编译脚本 -> 80 字节
+ 156  mak_h.cst               2555853    5704            0  CatScene 编译脚本 -> 15119 字节
+ 157  mic001b.cst             2561629     140           31  CatScene 编译脚本 -> 150 字节
+ 158  mic001c.cst             2561841     132           42  CatScene 编译脚本 -> 138 字节
+ 159  mic001d.cst             2562045     127           17  CatScene 编译脚本 -> 135 字节
+ 160  mic001e.cst             2562244   14479           49  CatScene 编译脚本 -> 61383 字节
+ 161  michiru_cm.cst          2576795      83           29  CatScene 编译脚本 -> 76 字节
+ 162  michiru_ed01.cst        2576950      85           25  CatScene 编译脚本 -> 78 字节
+ 163  michiru_ed02.cst        2577107      85           30  CatScene 编译脚本 -> 78 字节
+ 164  michiru_edSKIP01.cst    2577264     104           47  CatScene 编译脚本 -> 107 字节
+ 165  michiru_edSKIP02.cst    2577440     107           18  CatScene 编译脚本 -> 116 字节
+ 166  mic_001.cst             2577619   10325            9  CatScene 编译脚本 -> 41760 字节
+ 167  mic_002.cst             2588016   38633           36  CatScene 编译脚本 -> 189758 字节
+ 168  mic_003.cst             2626721   23551           50  CatScene 编译脚本 -> 97606 字节
+ 169  mic_004.cst             2650344   13205           45  CatScene 编译脚本 -> 53529 字节
+ 170  mic_005.cst             2663621   11829           11  CatScene 编译脚本 -> 56554 字节
+ 171  mic_006.cst             2675522   12329            5  CatScene 编译脚本 -> 56540 字节
+ 172  mic_007.cst             2687923   13958           12  CatScene 编译脚本 -> 62999 字节
+ 173  mic_008.cst             2701953   17066           16  CatScene 编译脚本 -> 76546 字节
+ 174  mic_009.cst             2719091   27475            2  CatScene 编译脚本 -> 115419 字节
+ 175  mic_010.cst             2746638   20320           42  CatScene 编译脚本 -> 90646 字节
+ 176  mic_011.cst             2767030   11359           30  CatScene 编译脚本 -> 49560 字节
+ 177  mic_012.cst             2778461   18342           26  CatScene 编译脚本 -> 79405 字节
+ 178  mic_013.cst             2796875   11751           24  CatScene 编译脚本 -> 49563 字节
+ 179  mic_014.cst             2808698   17562           44  CatScene 编译脚本 -> 64273 字节
+ 180  mic_015.cst             2826332    9077            3  CatScene 编译脚本 -> 39477 字节
+ 181  mic_016.cst             2835481    3022           23  CatScene 编译脚本 -> 8229 字节
+ 182  mic_016a.cst            2838575      76           28  CatScene 编译脚本 -> 76 字节
+ 183  mic_016b.cst            2838723    6769            2  CatScene 编译脚本 -> 32744 字节
+ 184  mic_017.cst             2845564    8845           30  CatScene 编译脚本 -> 37474 字节
+ 185  mic_018.cst             2854481   13598           44  CatScene 编译脚本 -> 43582 字节
+ 186  mic_019.cst             2868151    7407           11  CatScene 编译脚本 -> 28550 字节
+ 187  mic_020.cst             2875630   12398           26  CatScene 编译脚本 -> 44803 字节
+ 188  mic_021.cst             2888100   30347           14  CatScene 编译脚本 -> 88966 字节
+ 189  mic_021_02.cst          2918519     121           11  CatScene 编译脚本 -> 143 字节
+ 190  mic_022.cst             2918712   31059           23  CatScene 编译脚本 -> 111103 字节
+ 191  mic_023.cst             2949843    6542           26  CatScene 编译脚本 -> 27095 字节
+ 192  mic_024.cst             2956457    4829           12  CatScene 编译脚本 -> 16620 字节
+ 193  mic_bad.cst             2961358    8455            7  CatScene 编译脚本 -> 36480 字节
+ 194  mic_h_001.cst           2969885   41893           37  CatScene 编译脚本 -> 128866 字节
+ 195  mic_h_002.cst           3011850    2105           45  CatScene 编译脚本 -> 5558 字节
+ 196  mic_sg.cst              3014027     250           14  CatScene 编译脚本 -> 439 字节
+ 197  op.cst                  3014349   58688           41  CatScene 编译脚本 -> 256249 字节
+ 198  opmovie.cst             3073109      76           46  CatScene 编译脚本 -> 73 字节
+ 199  OPMOVIESKIP.cst         3073257     110           23  CatScene 编译脚本 -> 117 字节
+ 200  sachi_cm.cst            3073439      81           21  CatScene 编译脚本 -> 74 字节
+ 201  sachi_ed.cst            3073592      81           45  CatScene 编译脚本 -> 74 字节
+ 202  sachi_edSKIP.cst        3073745      51            8  CatScene 编译脚本 -> 42 字节
+ 203  sac_001.cst             3073868   29410            7  CatScene 编译脚本 -> 131739 字节
+ 204  sac_002.cst             3103350   26217           16  CatScene 编译脚本 -> 122541 字节
+ 205  sac_003.cst             3129639   33590           32  CatScene 编译脚本 -> 161525 字节
+ 206  sac_005.cst             3163301    4036           45  CatScene 编译脚本 -> 10557 字节
+ 207  sac_006.cst             3167409   15782           38  CatScene 编译脚本 -> 67737 字节
+ 208  sac_007.cst             3183263   28026           31  CatScene 编译脚本 -> 122505 字节
+ 209  sac_008.cst             3211361   25231            6  CatScene 编译脚本 -> 107164 字节
+ 210  sac_009.cst             3236664   16482            0  CatScene 编译脚本 -> 67714 字节
+ 211  sac_009_old.cst         3253218   67905            5  CatScene 编译脚本 -> 242136 字节
+ 212  sac_010.cst             3321195    4964           37  CatScene 编译脚本 -> 13151 字节
+ 213  sac_011.cst             3326231    5020           51  CatScene 编译脚本 -> 23825 字节
+ 214  sac_012.cst             3331323   28421           35  CatScene 编译脚本 -> 150059 字节
+ 215  sac_013.cst             3359816   32370           24  CatScene 编译脚本 -> 162128 字节
+ 216  sac_014.cst             3392258   28091            7  CatScene 编译脚本 -> 131427 字节
+ 217  sac_015.cst             3420421   30837            2  CatScene 编译脚本 -> 134611 字节
+ 218  sac_016.cst             3451330   16382           28  CatScene 编译脚本 -> 78826 字节
+ 219  sac_016h1.cst           3467784    3488           39  CatScene 编译脚本 -> 11320 字节
+ 220  sac_017.cst             3471344   18708           13  CatScene 编译脚本 -> 100711 字节
+ 221  sac_017h2.cst           3490124    9026           50  CatScene 编译脚本 -> 33515 字节
+ 222  sac_018.cst             3499222   33766           41  CatScene 编译脚本 -> 163113 字节
+ 223  sac_019.cst             3533060   36409           36  CatScene 编译脚本 -> 202072 字节
+ 224  sac_020.cst             3569541   13177            1  CatScene 编译脚本 -> 56570 字节
+ 225  sac_021.cst             3582790    9420           23  CatScene 编译脚本 -> 34442 字节
+ 226  sac_022.cst             3592282   10750           39  CatScene 编译脚本 -> 45838 字节
+ 227  sac_023a.cst            3603104   29383           12  CatScene 编译脚本 -> 125031 字节
+ 228  sac_023b.cst            3632559   12342           44  CatScene 编译脚本 -> 39699 字节
+ 229  sac_023bh2_init01.cst   3644973     104           34  CatScene 编译脚本 -> 115 字节
+ 230  sac_023bh2_init02.cst   3645149    4642           20  CatScene 编译脚本 -> 12894 字节
+ 231  sac_024.cst             3649863   28160           24  CatScene 编译脚本 -> 131481 字节
+ 232  sac_025.cst             3678095   10751           33  CatScene 编译脚本 -> 52654 字节
+ 233  sac_025h4.cst           3688918    2798           28  CatScene 编译脚本 -> 7515 字节
+ 234  sac_026.cst             3691788   15208           13  CatScene 编译脚本 -> 63310 字节
+ 235  sac_027.cst             3707068   16132           34  CatScene 编译脚本 -> 59029 字节
+ 236  sac_028.cst             3723272   14720           23  CatScene 编译脚本 -> 63343 字节
+ 237  sac_029.cst             3738064   10026            1  CatScene 编译脚本 -> 27105 字节
+ 238  sac_029b.cst            3748162   17371           21  CatScene 编译脚本 -> 54829 字节
+ 239  sac_bad.cst             3765605     122           11  CatScene 编译脚本 -> 148 字节
+ 240  sac_bad_init.cst        3765799     104            7  CatScene 编译脚本 -> 107 字节
+ 241  sac_bad_init02.cst      3765975     110           49  CatScene 编译脚本 -> 121 字节
+ 242  sac_bad_init03.cst      3766157    6158           11  CatScene 编译脚本 -> 15584 字节
+ 243  sac_ep.cst              3772387    7242           43  CatScene 编译脚本 -> 26338 字节
+ 244  start.cst               3779701     247            9  CatScene 编译脚本 -> 555 字节
+ 245  test.cst                3780020     201           30  CatScene 编译脚本 -> 293 字节
+ 246  yumiko_cm.cst           3780293      82           14  CatScene 编译脚本 -> 75 字节
+ 247  yumiko_ed.cst           3780447      82           32  CatScene 编译脚本 -> 75 字节
+ 248  yumiko_edSKIP.cst       3780601      98           50  CatScene 编译脚本 -> 103 字节
+ 249  yum_001.cst             3780771    9978           22  CatScene 编译脚本 -> 42533 字节
+ 250  yum_002a.cst            3790821   29401           50  CatScene 编译脚本 -> 143057 字节
+ 251  yum_002b.cst            3820294   20183            6  CatScene 编译脚本 -> 71532 字节
+ 252  yum_003.cst             3840549   48491           24  CatScene 编译脚本 -> 198097 字节
+ 253  yum_004a.cst            3889112   41425           33  CatScene 编译脚本 -> 116759 字节
+ 254  yum_004b.cst            3930609   35841           15  CatScene 编译脚本 -> 107936 字节
+ 255  yum_005.cst             3966522   26959           33  CatScene 编译脚本 -> 98195 字节
+ 256  yum_006.cst             3993553   44222            3  CatScene 编译脚本 -> 169792 字节
+ 257  yum_007.cst             4037847   35632           28  CatScene 编译脚本 -> 137664 字节
+ 258  yum_008.cst             4073551   66008           14  CatScene 编译脚本 -> 304926 字节
+ 259  yum_008_sel01.cst       4139631     120           32  CatScene 编译脚本 -> 145 字节
+ 260  yum_008_sel02.cst       4139823     120            3  CatScene 编译脚本 -> 145 字节
+ 261  yum_009.cst             4140015   17394           22  CatScene 编译脚本 -> 56258 字节
+ 262  yum_010.cst             4157481   39134           38  CatScene 编译脚本 -> 161767 字节
+ 263  yum_011.cst             4196687   37035           32  CatScene 编译脚本 -> 121752 字节
+
+[*] 类型统计:
+      CatScene 编译脚本         264
+[*] CST 自检: zlib 解压成功 264 / 失败 0
+[*] 共写出 264 个文件到 D:/work/FelineSystem2_fork/tool_scene_int/out
+
