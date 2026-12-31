@@ -42,8 +42,9 @@ $ python extract_scene_int.py ./scene.int ./out/.
 * https://github.com/weimingtom/FelineSystem2_fork/blob/master/tool_scene_int/SCENE_INT.md
 
 ## Why does not image.int work ?
-* see USE_HG3_PATH in include/file.hpp
+* See also USE_HG3_PATH in include/file.hpp, https://github.com/weimingtom/FelineSystem2_fork/blob/master/include/file.hpp
 * And extract any image.int (I use 灰色的果实（グリザイアの果実）.zip, this is 汉化版 (??? from touchgal ??? not sure) ) by garbro (need to choose game name), then put *.hg3 files to ./build/apps/assets/image/., then run 'make -f Makefile.msys2 test'
+* Also, you can buy it's steam game, https://store.steampowered.com/agecheck/app/345610/   
 
 -------------
 
