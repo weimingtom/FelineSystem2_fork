@@ -1,6 +1,6 @@
 #pragma once
 
-#define USE_HG3_PATH 1
+#define USE_HG3_PATH 0
 
 #include <utils.hpp>
 #include <asmodean.h>
@@ -227,14 +227,14 @@ private:
         // Call the original callback function
         (a.classobj->*a.cb)(data, sz, a.userdata);
     }
-
+#if USE_HG3_PATH
 	template <typename A>
     void decryptKifAndProcess0(byte *data, size_t sz, const A a)
     {
         // Call the original callback function
         (a.classobj->*a.cb)(data, sz, a.userdata);
     }
-	
+#endif
 	
     std::vector<byte> readFile(const std::string &, uint64_t = 0, uint64_t = 0);
 };

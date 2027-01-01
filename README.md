@@ -43,8 +43,14 @@ $ python extract_scene_int.py ./scene.int ./out/.
 
 ## Why does not image.int work ?
 * See also USE_HG3_PATH in include/file.hpp, https://github.com/weimingtom/FelineSystem2_fork/blob/master/include/file.hpp
+* =====================
+* If USE_HG3_PATH == 1, extract .hg3 files to ./build/apps/assets/image/.
 * And extract any image.int (I use 灰色的果实（グリザイアの果実）.zip, this is 汉化版 (??? from touchgal ??? not sure) ) by garbro (need to choose game name), then put *.hg3 files to ./build/apps/assets/image/., then run 'make -f Makefile.msys2 test'
+* =====================
+* If USE_HG3_PATH == 0, use ./build/apps/assets/image.int
 * Also, you can buy it's steam game, The Fruit of Grisaia, https://store.steampowered.com/app/345610/The_Fruit_of_Grisaia   
+* And then put English Steam version's image.int to ./build/apps/assets/image.int
+* Then run 'make -f Makefile.msys2 test'
 
 -------------
 
